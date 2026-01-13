@@ -1,0 +1,141 @@
+body {
+    --bg-color: #141414;
+    --menu-color: #1f1f1f;
+    --btn-color: #333333;
+    --green-color: #ccef57;
+    display: flex;
+    background: var(--bg-color);
+    align-items: center;
+    justify-content: center;
+    font-family: "roboto", sans-serif;
+    height: 100vh;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+h1 {
+    color: #fff;
+    margin: 20px 0 10px 0;
+    font-size: 1.8rem;
+}
+
+h2 {
+    color: var(--green-color);
+    margin-bottom: 10px;
+     font-size: 1.2rem;
+}
+
+p {
+    margin: 20px;
+    font-size: 1rem;
+      color: #fff;
+    font-style: italic;
+}
+
+.card {
+    position: relative;
+}
+
+.container {
+    background: var(--menu-color);
+    width: 380px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0 0 10px 10px;
+    border-top: 4px solid var(--btn-color);
+
+}
+
+.container-top {
+    background: var(--green-color);
+    height: 100px;
+    border-radius: 20px 20px 0 0;
+}
+
+.profile {
+    border-radius: 50%;
+    width: 30%;
+    position: absolute;
+    top: 6%;
+    transition: opacity 0.3s ease;
+    z-index: 3;
+}
+
+.profile.fade-out {
+    opacity: 0;
+}
+
+.green-circle {
+    border-radius: 50%;
+    width: 126px;
+    height: 126px;
+    border: solid 4px var(--green-color);
+    background-color: #ccef57;
+    position: absolute;
+    top: 5%;
+    z-index: 2;
+}
+
+button {
+    background-color: var(--btn-color);
+    width: 100%;
+    font-size: 1rem;
+    padding: 8px 0;
+    border-radius: 4px;
+    border: solid 1px transparent;
+    color: #fff;
+    margin: 8px 0;
+    cursor: pointer;
+    transition: border .4s ease, color .4s ease;
+}
+
+button:hover {
+    border: solid 1px var(--green-color);
+    color: var(--green-color);
+}
+
+@media  screen and (max-width: 380px)  {
+
+    .container-top {
+        width: 90%;
+        height: 90px;
+    }
+
+    .profile {
+        top: 5%;
+    }
+
+    .green-circle {
+        top: 4%;
+    width: 120px;
+    height: 120px;
+    }
+
+    .container {
+    background: var(--menu-color);
+    width: 90%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+}
